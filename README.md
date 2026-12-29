@@ -667,6 +667,29 @@ If you complete the main features of the project you can try out the below featu
 
 - Also it's important to publish your code frequently using `Step - 4` in the Instructions tab.
 
+## Add Your API Key
+
+This app uses your GitHub personal access token as its API key.
+
+1. Open [GitHub token settings](https://github.com/settings/personal-access-tokens) and click **Generate new token**.
+2. Set an expiration date and choose **Public repositories** (read-only). No other permissions are needed.
+3. Copy the token.
+4. Create a file named `.env` in the project root, next to `package.json`.
+5. Add this line, replacing the placeholder with your token:
+
+   ```
+   REACT_APP_GPV_API_KEY=your_api_key_here
+   ```
+
+6. Start the app, or restart it if it's already running:
+
+   ```bash
+   npm install
+   npm start
+   ```
+
+**Keep your token private.** Don't commit `.env`, and don't deploy a public build that contains your token. The app sends the token to the NxtWave API (`apis2.ccbp.in`).
+
 > ### _Things to Keep in Mind_
 >
 > - All components you implement should go in the `src/components` directory.
